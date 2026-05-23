@@ -103,7 +103,8 @@ class Mapel extends Component {
 
       {this.state.showForm && (
         <form onSubmit={this.handleSubmit}>
-
+          <div className="form-group">
+      <label>Nama Mapel</label>
           <input
             name="nama_mapel"
             placeholder="Nama Mapel"
@@ -111,6 +112,7 @@ class Mapel extends Component {
             onChange={this.handleChange}
             className="input"
           />
+          </div>
 
           {this.state.errors.nama_mapel && (
             <p className="error">

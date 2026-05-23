@@ -164,27 +164,34 @@ onClick={() =>
   </button>
     {this.state.showForm && (
           <form onSubmit={this.handleSubmit} className="form">
-
+                       <div className="form-group">
+      <label>Pilih Nisn</label>
             <select
               name="siswa_id"
               value={this.state.siswa_id}
               onChange={this.handleChange}
               className="input"
             >
+        
               <option value="">Pilih Nisn</option>
               {this.state.siswa.map((s) => (
               <option key={s.id} value={s.id}>
                 {s.nama_lengkap}   
               </option>
             ))}
+          
 
             </select>
+              </div>
+                    <div className="form-group">
+      <label>Pilih Mapel</label>
             <select
               name="mapel_id"
               value={this.state.mapel_id}
               onChange={this.handleChange}
               className="input"
             >
+           
               <option value="">Pilih Mapel</option>
           {this.state.mapel.map((m) => (
             <option key={m.id} value={m.id}>
@@ -192,7 +199,11 @@ onClick={() =>
             </option>
           ))}
             </select>
+          </div>
 
+
+             <div className="form-group">
+      <label>Nilai Tugas</label>
             <input
             type="number"
               name="nilai_tugas"
@@ -201,6 +212,9 @@ onClick={() =>
               onChange={this.handleChange}
               className="input"
             />
+            </div>
+               <div className="form-group">
+      <label>Nilai Uts</label>
             <input
             type="number"
               name="nilai_uts"
@@ -208,7 +222,9 @@ onClick={() =>
               value={this.state.nilai_uts}
               onChange={this.handleChange}
               className="input"
-            />
+            /></div>
+               <div className="form-group">
+      <label>Nilai Uas</label>
             <input
             type="number"
               name="nilai_uas"
@@ -216,7 +232,7 @@ onClick={() =>
               value={this.state.nilai_uas}
               onChange={this.handleChange}
               className="input"
-            />
+            /></div>
 
             <div className="button-group">
               <button className="submit-btn">
